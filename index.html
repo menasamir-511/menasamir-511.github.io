@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mena Samir — FCIT Student Portfolio</title>
+<meta name="description" content="Portfolio of Mena Samir, student at the Faculty of Computers and Information Technology: Python, Flask, SQLite and web coursework projects.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="style.css">
+<noscript>
+  <style>
+    /* Without JavaScript: hide the menu button and show the links inline. */
+    @media (max-width: 1023px) {
+      .nav-toggle { display: none !important; }
+      .header-inner { flex-wrap: wrap; }
+      .nav {
+        display: flex; position: static; flex-direction: row; flex-wrap: wrap;
+        padding: 8px 0 12px; gap: 16px; background: transparent;
+        border: 0; box-shadow: none;
+      }
+      .nav-list { flex-direction: row; flex-wrap: wrap; gap: 16px; }
+      .nav-list a { padding: 2px 0; border: 0; font-size: 0.9rem; }
+      .nav .btn-ghost { margin-top: 0; }
+    }
+  </style>
+</noscript>
+</head>
+<body>
+
+<!--
+  =====================================================================
+  MENA SAMIR — PORTFOLIO
+  Plain HTML + CSS + JS. No build step, no libraries, no CDN.
+
+  HOW TO FIND WHAT YOU NEED TO FILL IN
+  Every placeholder is wrapped like this:  <span class="ph">[TEXT]</span>
+  and shows in amber on the page. Search this file for  class="ph"
+  to jump to each one. Here is the full list:
+
+  HERO
+   1.  Availability pill .......... [AVAILABILITY STATUS]
+  ABOUT
+   2.  Level / year stat .......... [YOUR LEVEL]
+   3.  GPA stat ................... [GPA]
+   4.  Degree name ................ [DEGREE]
+   5.  Goals card ................. [YOUR GOAL]
+  SKILLS
+   6.  Soft skills + language ..... [SOFT SKILL] x2, [LANGUAGE]
+  PROJECTS
+   7.  Screenshots (4 cards) ...... [ADD A SCREENSHOT]
+   8.  Repo links (3 cards) ....... [ADD REPO LINK]
+  EDUCATION
+   9.  Dates ...................... [START YEAR] [END YEAR]
+   10. Degree name ................ [DEGREE]
+   11. GPA / honours line ......... [GPA OR HONOURS]
+   12. Optional second entry ...... [PROGRAM] [INSTITUTION]
+  EXPERIENCE & ACTIVITIES
+   13. Two placeholder entries .... dates, role, organisation, detail
+  CERTIFICATES & ACHIEVEMENTS
+   14. Achievement row ............ achievement, organiser, year
+  CONTACT
+   15. Email address .............. [YOUR EMAIL]
+   16. Reply time ................. [REPLY TIME]
+
+  ALREADY REAL: her name, photo (photo.jpg), GitHub, LinkedIn, Innovation
+  University, the six certificates (each with its image), the four projects and the
+  skills list.
+  =====================================================================
+-->
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">MENA<span class="logo-dot">.</span>SAMIR</a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <svg class="ico ico-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <svg class="ico ico-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+      </ul>
+      <a class="btn btn-ghost btn-sm" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= 01 · HERO ================= -->
+  <section class="hero" id="hero" aria-labelledby="hero-name">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">FCIT Student · Egypt</p>
+        <h1 class="hero-name" id="hero-name">Mena<br>Samir</h1>
+        <p class="hero-title">FCIT Student <span class="slash">/</span> Python &amp; Web Development</p>
+        <p class="hero-intro">
+          I study at the Faculty of Computers and Information Technology, and I learn by
+          building working software: a Python implementation of a string-algorithms paper,
+          a Flask and SQLite clinic management app, and interactive course projects.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            View my work
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn-secondary" href="#contact">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            </svg>
+            Get in touch
+          </a>
+        </div>
+        <ul class="social">
+          <li>
+            <a class="social-link" href="https://github.com/menasamir-511" aria-label="GitHub profile (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.47.08.65-.2.65-.45v-1.6c-2.6.56-3.15-1.25-3.15-1.25-.42-1.08-1.03-1.37-1.03-1.37-.85-.58.06-.57.06-.57.94.07 1.43.97 1.43.97.83 1.42 2.18 1.01 2.71.77.08-.6.33-1.01.6-1.25-2.08-.24-4.26-1.04-4.26-4.63 0-1.02.36-1.86.96-2.51-.1-.24-.42-1.19.09-2.48 0 0 .78-.25 2.56.96a8.8 8.8 0 0 1 4.66 0c1.78-1.21 2.56-.96 2.56-.96.51 1.29.19 2.24.09 2.48.6.65.96 1.49.96 2.51 0 3.6-2.19 4.39-4.28 4.62.34.29.64.87.64 1.75v2.6c0 .25.17.54.66.45A9.5 9.5 0 0 0 12 2.5z" fill="currentColor"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="https://www.linkedin.com/in/mena-samir-34b607397" aria-label="LinkedIn profile (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5.5 8.5h3v10h-3zM7 4.2a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM11 8.5h2.9v1.4c.5-.9 1.5-1.6 2.9-1.6 2.2 0 3.2 1.4 3.2 3.7v6.5h-3v-5.7c0-1.3-.5-2-1.6-2-1 0-1.6.7-1.6 2v5.7H11z" fill="currentColor"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-figure">
+        <div class="avatar">
+          <img class="avatar-img" src="photo.jpg" alt="Mena Samir" width="800" height="800" decoding="async">
+        </div>
+        <span class="status-pill">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="ph">[Availability status]</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 · ABOUT ================= -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 class="section-title" id="about-title">About <span class="accent accent-teal">Me</span></h2>
+      <p class="section-sub">A student who learns by shipping small, finished things.</p>
+
+      <div class="about-grid">
+        <article class="card about-bio">
+          <p>
+            I'm Mena Samir Abdelkareem Mahdy, a student at the Faculty of Computers and Information
+            Technology, Innovation University. Most of what I know comes from coursework I had to
+            finish and defend: automata theory and string algorithms, a web application built in a
+            team, data visualisation, and knowledge representation with ontologies.
+          </p>
+          <p>
+            I like projects where the result is something I can run and explain, and I'd rather
+            understand a line of code than copy it. My recent work is in Python, Flask and SQLite,
+            with HTML, CSS and JavaScript on the front end.
+          </p>
+          <dl class="stats">
+            <div class="stat">
+              <dt>Year</dt>
+              <dd><span class="ph">[Your level]</span></dd>
+            </div>
+            <div class="stat">
+              <dt>Projects</dt>
+              <dd>04</dd>
+            </div>
+            <div class="stat">
+              <dt>Certificates</dt>
+              <dd>04</dd>
+            </div>
+            <div class="stat">
+              <dt>GPA</dt>
+              <dd><span class="ph">[GPA]</span></dd>
+            </div>
+          </dl>
+        </article>
+
+        <div class="about-side">
+          <article class="card side-card">
+            <span class="chip-icon chip-icon-teal" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <path d="M2.5 8.5L12 4l9.5 4.5L12 13 2.5 8.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M6.5 10.5v4.6c0 1.6 2.5 2.9 5.5 2.9s5.5-1.3 5.5-2.9v-4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M21 9v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3 class="side-title">Academic Background</h3>
+            <p class="side-text">
+              <span class="ph">[Degree]</span> in Computer Science,
+              Faculty of Computers and Information Technology, Innovation University.
+            </p>
+            <p class="side-text small">Coursework: CS311, CF311, CF312, CF321.</p>
+          </article>
+
+          <article class="card side-card">
+            <span class="chip-icon chip-icon-purple" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <path d="M4 5.5h6a2 2 0 0 1 2 2v11a1.7 1.7 0 0 0-1.7-1.7H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M20 5.5h-6a2 2 0 0 0-2 2v11a1.7 1.7 0 0 1 1.7-1.7H20z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 class="side-title">Interests</h3>
+            <p class="side-text">
+              String algorithms, web application development, data visualisation and knowledge
+              representation — the areas my coursework has taken me through so far.
+            </p>
+          </article>
+
+          <article class="card side-card">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <circle cx="12" cy="12" r="1.1" fill="currentColor"/>
+              </svg>
+            </span>
+            <h3 class="side-title">Goals</h3>
+            <p class="side-text"><span class="ph">[Your goal — e.g. a summer internship in backend development]</span></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 · SKILLS ================= -->
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <h2 class="section-title" id="skills-title">Skills &amp; <span class="accent accent-purple">Technologies</span></h2>
+      <p class="section-sub">The tools I actually use in coursework, with honest levels.</p>
+
+      <div class="skills-grid">
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="chip-icon chip-icon-teal" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <path d="M5 7l3.5 5L5 17M12 17h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 class="skill-title">Programming Languages</h3>
+          </div>
+          <ul class="chips">
+            <li class="chip">Python <span class="chip-sep">·</span> Intermediate</li>
+            <li class="chip">JavaScript <span class="chip-sep">·</span> Intermediate</li>
+            <li class="chip">HTML <span class="chip-sep">·</span> Intermediate</li>
+            <li class="chip">CSS <span class="chip-sep">·</span> Intermediate</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="chip-icon chip-icon-purple" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <path d="M12 3l8 4.5-8 4.5-8-4.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M4 12l8 4.5 8-4.5M4 16.5L12 21l8-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 class="skill-title">Frameworks &amp; Libraries</h3>
+          </div>
+          <ul class="chips">
+            <li class="chip">Flask <span class="chip-sep">·</span> Intermediate</li>
+            <li class="chip">Bootstrap <span class="chip-sep">·</span> Intermediate</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <path d="M14.5 6.5a3.6 3.6 0 0 1 4.9 4.9l-1.4 1.4-4.9-4.9zM13.1 7.9l-7 7v3.4h3.4l7-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 class="skill-title">Tools &amp; Platforms</h3>
+          </div>
+          <ul class="chips">
+            <li class="chip">SQLite <span class="chip-sep">·</span> Intermediate</li>
+            <li class="chip">Git &amp; GitHub <span class="chip-sep">·</span> Learning</li>
+            <li class="chip">Protégé / OWL <span class="chip-sep">·</span> Learning</li>
+            <li class="chip">Microsoft PowerPoint <span class="chip-sep">·</span> Intermediate</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="chip-icon chip-icon-amber" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <path d="M20 12.5c0 3.3-3.6 6-8 6-1 0-2-.1-2.9-.4L4 20l1.4-3.6A5.6 5.6 0 0 1 4 12.5c0-3.3 3.6-6 8-6s8 2.7 8 6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3 class="skill-title">Soft Skills</h3>
+          </div>
+          <ul class="chips">
+            <li class="chip"><span class="ph">[Soft skill]</span></li>
+            <li class="chip"><span class="ph">[Soft skill]</span></li>
+            <li class="chip"><span class="ph">[Language — e.g. Arabic native, English B2]</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <ul class="legend">
+        <li><strong>Intermediate</strong> — built at least one project</li>
+        <li><strong>Learning</strong> — currently studying</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= 04 · PROJECTS ================= -->
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 class="section-title" id="projects-title">Featured <span class="accent accent-teal">Projects</span></h2>
+      <p class="section-sub">Coursework I built, ran, tested and explained.</p>
+
+      <div class="filters" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <article class="card project-card" data-tags="Algorithms">
+          <div class="shot">
+            <span class="shot-note ph">[Add a screenshot]</span>
+            <span class="shot-hint">16 : 9 · 1280 × 720 px · PNG or JPG under 250 KB</span>
+          </div>
+          <div class="project-body">
+            <p class="project-meta"><span>Coursework</span><span class="meta-sep">·</span><span>CS311</span></p>
+            <h3 class="project-title">String Covers in Python</h3>
+            <p class="project-desc">
+              An implementation of the String Covers algorithm from Radoszewski and Zuba,
+              “Computing String Covers in Sublinear Time” (Theory of Computing Systems, 2026).
+              Given a text, it finds every substring that covers it — every position is inside at
+              least one copy. Built from the paper's steps: KMP failure function, border chain,
+              then Z-function occurrence counts and a gap check. Includes a unit test suite and a
+              README that explains the method.
+            </p>
+            <ul class="chips chips-tight">
+              <li class="chip">Python</li>
+              <li class="chip">Algorithms</li>
+              <li class="chip">Unit testing</li>
+            </ul>
+            <div class="project-links">
+              <a class="link" href="https://github.com/menasamir-511/cs311-string-covers" target="_blank" rel="noopener noreferrer">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M9 18l-5-6 5-6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Source code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card" data-tags="Web">
+          <div class="shot">
+            <span class="shot-note ph">[Add a screenshot]</span>
+            <span class="shot-hint">16 : 9 · 1280 × 720 px · PNG or JPG under 250 KB</span>
+          </div>
+          <div class="project-body">
+            <p class="project-meta"><span>Coursework</span><span class="meta-sep">·</span><span>CF311</span></p>
+            <h3 class="project-title">Pediatric Clinic Management System</h3>
+            <p class="project-desc">
+              A web application for running a children's clinic: patients, doctors, appointments,
+              medical records, prescriptions, billing and user accounts. Flask and SQLite on the
+              server, with HTML, CSS, JavaScript and Bootstrap on the front end. Two-person
+              coursework team; the project ships with a 16-case manual test report covering unit,
+              integration and system tests.
+            </p>
+            <ul class="chips chips-tight">
+              <li class="chip">Flask</li>
+              <li class="chip">SQLite</li>
+              <li class="chip">Bootstrap</li>
+              <li class="chip">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a class="link" href="#">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M9 18l-5-6 5-6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="ph">[Add repo link]</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card" data-tags="AI &amp; Data">
+          <div class="shot">
+            <span class="shot-note ph">[Add a screenshot]</span>
+            <span class="shot-hint">16 : 9 · 1280 × 720 px · PNG or JPG under 250 KB</span>
+          </div>
+          <div class="project-body">
+            <p class="project-meta"><span>Coursework</span><span class="meta-sep">·</span><span>CF312</span></p>
+            <h3 class="project-title">Interactive Visual Analytics Deck</h3>
+            <p class="project-desc">
+              An interactive PowerPoint presentation modelled on a visual-analytics lecture:
+              a clickable chapter menu, slides that link to each other, and charts computed from a
+              real dataset (Palmer Penguins, 344 rows across three species and three islands).
+              Plain PowerPoint hyperlinks — no macros, no plugins.
+            </p>
+            <ul class="chips chips-tight">
+              <li class="chip">PowerPoint</li>
+              <li class="chip">Data visualisation</li>
+            </ul>
+            <div class="project-links">
+              <a class="link" href="#">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M9 18l-5-6 5-6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="ph">[Add repo link]</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card" data-tags="AI &amp; Data">
+          <div class="shot">
+            <span class="shot-note ph">[Add a screenshot]</span>
+            <span class="shot-hint">16 : 9 · 1280 × 720 px · PNG or JPG under 250 KB</span>
+          </div>
+          <div class="project-body">
+            <p class="project-meta"><span>Coursework</span><span class="meta-sep">·</span><span>CF321</span></p>
+            <h3 class="project-title">Ontology Modelling in Protégé</h3>
+            <p class="project-desc">
+              OWL ontologies built in Protégé for a knowledge-representation course: classes,
+              properties, domain and range restrictions, then reasoner queries to check what the
+              ontology entails under the open-world assumption.
+            </p>
+            <ul class="chips chips-tight">
+              <li class="chip">Protégé</li>
+              <li class="chip">OWL</li>
+              <li class="chip">Description logic</li>
+            </ul>
+            <div class="project-links">
+              <a class="link" href="#">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M9 18l-5-6 5-6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="ph">[Add repo link]</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 · EDUCATION ================= -->
+  <section class="section" id="education" aria-labelledby="education-title">
+    <div class="wrap">
+      <h2 class="section-title accent accent-teal" id="education-title">Education</h2>
+      <p class="section-sub">Where I'm building my foundations.</p>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-badge badge-teal" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24" focusable="false">
+              <path d="M2.5 8.5L12 4l9.5 4.5L12 13 2.5 8.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M6.5 10.5v4.6c0 1.6 2.5 2.9 5.5 2.9s5.5-1.3 5.5-2.9v-4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <article class="card timeline-card">
+            <div class="timeline-top">
+              <p class="timeline-date">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span class="ph">[Start year]</span> – Expected <span class="ph">[End year]</span>
+              </p>
+              <span class="badge badge-current"><span class="dot" aria-hidden="true"></span>Current</span>
+            </div>
+            <h3 class="timeline-title">
+              <span class="ph">[Degree — e.g. B.Sc. in Computer Science]</span>
+            </h3>
+            <p class="timeline-org">Faculty of Computers &amp; Information Technology · Innovation University</p>
+            <p class="timeline-meta">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+              Egypt <span class="meta-sep">·</span> Department: Computer Science
+            </p>
+            <ul class="bullet-list">
+              <li>Relevant coursework: CS311 (automata and formal languages), CF311 (web development), CF312 (data and visual analytics), CF321 (knowledge representation and ontologies).</li>
+              <li><span class="ph">[GPA or honours — optional, only if it helps you]</span></li>
+            </ul>
+          </article>
+        </li>
+
+        <li class="timeline-item timeline-item-right">
+          <span class="timeline-badge badge-purple" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24" focusable="false">
+              <path d="M4 5.5h6a2 2 0 0 1 2 2v11a1.7 1.7 0 0 0-1.7-1.7H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M20 5.5h-6a2 2 0 0 0-2 2v11a1.7 1.7 0 0 1 1.7-1.7H20z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <article class="card timeline-card">
+            <div class="timeline-top">
+              <p class="timeline-date">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span class="ph">[Year]</span>
+              </p>
+              <span class="badge badge-done">Completed</span>
+            </div>
+            <h3 class="timeline-title"><span class="ph">[Program / diploma / bootcamp]</span></h3>
+            <p class="timeline-org"><span class="ph">[Institution]</span></p>
+            <ul class="bullet-list">
+              <li><span class="ph">[What you learned or built]</span></li>
+            </ul>
+            <p class="timeline-note">Optional — delete this whole entry if it doesn't apply.</p>
+          </article>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= 06 · EXPERIENCE & ACTIVITIES ================= -->
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <h2 class="section-title" id="experience-title">Experience &amp; <span class="accent accent-purple">Activities</span></h2>
+      <p class="section-sub">Internships, student activities, volunteering and communities.</p>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-badge badge-teal" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24" focusable="false">
+              <rect x="3.5" y="7.5" width="17" height="11.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M9 7.5V6a1.8 1.8 0 0 1 1.8-1.8h2.4A1.8 1.8 0 0 1 15 6v1.5M3.5 12.5h17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <article class="card timeline-card">
+            <div class="timeline-top">
+              <p class="timeline-date">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span class="ph">[Month year]</span> – <span class="ph">[Month year]</span>
+              </p>
+              <span class="timeline-kind">Internship</span>
+            </div>
+            <h3 class="timeline-title"><span class="ph">[Role — e.g. Software Engineering Intern]</span></h3>
+            <p class="timeline-org"><span class="ph">[Company name]</span></p>
+            <p class="timeline-meta">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+              <span class="ph">[Onsite / remote · city]</span>
+            </p>
+            <ul class="bullet-list">
+              <li><span class="ph">[What you did + the result — e.g. built X that reduced Y by 20%]</span></li>
+              <li><span class="ph">[Second achievement]</span></li>
+            </ul>
+            <p class="timeline-note">Placeholder — replace with a real entry, or delete this whole item.</p>
+          </article>
+        </li>
+
+        <li class="timeline-item timeline-item-right">
+          <span class="timeline-badge badge-purple" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M5.5 20c.7-4 3.3-6 6.5-6s5.8 2 6.5 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <article class="card timeline-card">
+            <div class="timeline-top">
+              <p class="timeline-date">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span class="ph">[Year]</span> – Present
+              </p>
+              <span class="timeline-kind">Student activity</span>
+            </div>
+            <h3 class="timeline-title"><span class="ph">[Role — e.g. Technical team member]</span></h3>
+            <p class="timeline-org"><span class="ph">[Student club or community name]</span></p>
+            <ul class="bullet-list">
+              <li><span class="ph">[What you organised, taught or built]</span></li>
+            </ul>
+            <p class="timeline-note">Placeholder — replace with a real entry, or delete this whole item.</p>
+          </article>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= 07 · CERTIFICATES & ACHIEVEMENTS ================= -->
+  <section class="section" id="certificates" aria-labelledby="certificates-title">
+    <div class="wrap">
+      <h2 class="section-title" id="certificates-title">Certificates &amp; <span class="accent accent-green">Achievements</span></h2>
+      <p class="section-sub">Credentials I have completed, listed as issued. Click any certificate to open the full image.</p>
+
+      <div class="certs-grid">
+
+        <article class="card cert-card">
+          <div class="cert-top">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.6 14.2L7.5 21l4.5-2.4L16.5 21l-1.1-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="badge badge-done"><span class="dot" aria-hidden="true"></span>Completed</span>
+          </div>
+                    <a class="cert-shot" href="cert-1.jpg" target="_blank" rel="noopener"
+             aria-label="Open the full certificate image in a new tab (Oracle Academy Database Foundations)">
+            <img src="cert-1.jpg" alt="Oracle Academy Award of Completion for Database Foundations, awarded to Mena Samir Abdelkareem" width="1080" height="816" decoding="async">
+            <span class="cert-shot-tag" aria-hidden="true">View full size</span>
+          </a>
+<h3 class="cert-title">Award of Completion — Database Foundations (English)</h3>
+          <p class="cert-org">Oracle Academy</p>
+          <p class="cert-date">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            Completed 27 May 2026
+          </p>
+          <p class="cert-extra">Awarded to Mena Samir Abdelkareem · Instructor Marwa M. Abd El Hamid</p>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-top">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.6 14.2L7.5 21l4.5-2.4L16.5 21l-1.1-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="badge badge-done"><span class="dot" aria-hidden="true"></span>Completed</span>
+          </div>
+                    <a class="cert-shot" href="cert-2.jpg" target="_blank" rel="noopener"
+             aria-label="Open the full certificate image in a new tab (Artificial Intelligence (AI) Level 1)">
+            <img src="cert-2.jpg" alt="Artificial Intelligence (AI) Level 1 certificate, 120 hours, 29 August to 24 September 2026" width="1404" height="993" decoding="async">
+            <span class="cert-shot-tag" aria-hidden="true">View full size</span>
+          </a>
+<h3 class="cert-title">Artificial Intelligence (AI) Level 1</h3>
+          <p class="cert-date">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            29 August – 24 September 2026
+          </p>
+          <p class="cert-extra">120 total hours · Issued to Mena Samir Abdelkareem Mahdy</p>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-top">
+            <span class="chip-icon chip-icon-teal" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.6 14.2L7.5 21l4.5-2.4L16.5 21l-1.1-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="badge badge-done"><span class="dot" aria-hidden="true"></span>Attendance</span>
+          </div>
+                    <a class="cert-shot" href="cert-3.jpg" target="_blank" rel="noopener"
+             aria-label="Open the full certificate image in a new tab (Red Hat Linux Fundamentals)">
+            <img src="cert-3.jpg" alt="Red Hat Training certificate of attendance for Getting Started with Linux Fundamentals (RH104 - RHA)" width="1320" height="1020" decoding="async">
+            <span class="cert-shot-tag" aria-hidden="true">View full size</span>
+          </a>
+<h3 class="cert-title">Getting Started with Linux Fundamentals (RH104 - RHA) Ver. 9.1</h3>
+          <p class="cert-org">Red Hat Training</p>
+          <p class="cert-date">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            Certificate of attendance · 30 April 2026 · 16 credit hours
+          </p>
+          <a class="link" href="https://www.credly.com/badges/547c17f3-eceb-4e81-89db-4b8c04d6eb85" target="_blank" rel="noopener noreferrer">
+            Verify credential
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-top">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.6 14.2L7.5 21l4.5-2.4L16.5 21l-1.1-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="badge badge-done"><span class="dot" aria-hidden="true"></span>Completed</span>
+          </div>
+                    <a class="cert-shot" href="cert-4.jpg" target="_blank" rel="noopener"
+             aria-label="Open the full certificate image in a new tab (Introduction to Software Testing)">
+            <img src="cert-4.jpg" alt="Certificate of completion for Introduction to Software Testing Concepts and Techniques" width="1404" height="993" decoding="async">
+            <span class="cert-shot-tag" aria-hidden="true">View full size</span>
+          </a>
+<h3 class="cert-title">Introduction to Software Testing Concepts &amp; Techniques</h3>
+          <p class="cert-date">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            Completed 27 November 2026
+          </p>
+          <p class="cert-extra">1 hour 20 minutes</p>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-top">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.6 14.2L7.5 21l4.5-2.4L16.5 21l-1.1-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="badge badge-done"><span class="dot" aria-hidden="true"></span>Completed</span>
+          </div>
+          <a class="cert-shot" href="cert-5.jpg" target="_blank" rel="noopener"
+             aria-label="Open the full certificate image in a new tab (Test Automation Guidelines with Selenium and TestNG)">
+            <img src="cert-5.jpg" alt="Certificate of completion for Test Automation Guidelines with Selenium and TestNG" width="1404" height="993" decoding="async">
+            <span class="cert-shot-tag" aria-hidden="true">View full size</span>
+          </a>
+          <h3 class="cert-title">Test Automation Guidelines with Selenium and TestNG</h3>
+          <p class="cert-date">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            Completed 28 November 2026
+          </p>
+          <p class="cert-extra">1 hour 18 minutes</p>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-top">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.6 14.2L7.5 21l4.5-2.4L16.5 21l-1.1-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="badge badge-done"><span class="dot" aria-hidden="true"></span>Completed</span>
+          </div>
+          <a class="cert-shot" href="cert-6.jpg" target="_blank" rel="noopener"
+             aria-label="Open the full certificate image in a new tab (ISTQB Foundation Level)">
+            <img src="cert-6.jpg" alt="Certificate of completion for ISTQB Foundation Level" width="1404" height="993" decoding="async">
+            <span class="cert-shot-tag" aria-hidden="true">View full size</span>
+          </a>
+          <h3 class="cert-title">ISTQB Foundation Level</h3>
+          <p class="cert-date">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="4" y="5.5" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            Completed 29 November 2026
+          </p>
+          <p class="cert-extra">2 hours 20 minutes</p>
+        </article>
+
+      </div>
+
+      <article class="card achievement">
+        <span class="chip-icon chip-icon-teal" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24" focusable="false">
+            <path d="M8 4h8v5a4 4 0 0 1-8 0z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M8 5H5.5v1.5A3 3 0 0 0 8.5 9.5M16 5h2.5v1.5a3 3 0 0 1-3 3M12 13v4M9 20h6M10.5 17h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <div>
+          <h3 class="achievement-title"><span class="ph">[Achievement — e.g. 2nd place, university hackathon]</span></h3>
+          <p class="achievement-meta">
+            <span class="ph">[Organiser]</span> <span class="meta-sep">·</span>
+            <span class="ph">[Year]</span> <span class="meta-sep">·</span>
+            <span class="ph">[One line of context]</span>
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 08 · CONTACT ================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 class="section-title">Get in <span class="accent accent-purple">Touch</span></h2>
+      <p class="section-sub">Open to internships, student collaborations and coursework teams.</p>
+
+      <div class="contact-grid">
+        <article class="card contact-list">
+          <ul class="contact-items">
+            <li>
+              <span class="chip-icon chip-icon-teal" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                  <path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <p class="contact-label">Email</p>
+                <p class="contact-value"><span class="ph">[your.email@example.com]</span></p>
+              </div>
+            </li>
+            <li>
+              <span class="chip-icon chip-icon-purple" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                  <path d="M5.5 8.5h3v10h-3zM7 4.2a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM11 8.5h2.9v1.4c.5-.9 1.5-1.6 2.9-1.6 2.2 0 3.2 1.4 3.2 3.7v6.5h-3v-5.7c0-1.3-.5-2-1.6-2-1 0-1.6.7-1.6 2v5.7H11z" fill="currentColor"/>
+                </svg>
+              </span>
+              <div>
+                <p class="contact-label">LinkedIn</p>
+                <p class="contact-value">
+                  <a href="https://www.linkedin.com/in/mena-samir-34b607397" target="_blank" rel="noopener noreferrer">linkedin.com/in/mena-samir-34b607397</a>
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="chip-icon chip-icon-green" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.47.08.65-.2.65-.45v-1.6c-2.6.56-3.15-1.25-3.15-1.25-.42-1.08-1.03-1.37-1.03-1.37-.85-.58.06-.57.06-.57.94.07 1.43.97 1.43.97.83 1.42 2.18 1.01 2.71.77.08-.6.33-1.01.6-1.25-2.08-.24-4.26-1.04-4.26-4.63 0-1.02.36-1.86.96-2.51-.1-.24-.42-1.19.09-2.48 0 0 .78-.25 2.56.96a8.8 8.8 0 0 1 4.66 0c1.78-1.21 2.56-.96 2.56-.96.51 1.29.19 2.24.09 2.48.6.65.96 1.49.96 2.51 0 3.6-2.19 4.39-4.28 4.62.34.29.64.87.64 1.75v2.6c0 .25.17.54.66.45A9.5 9.5 0 0 0 12 2.5z" fill="currentColor"/>
+                </svg>
+              </span>
+              <div>
+                <p class="contact-label">GitHub</p>
+                <p class="contact-value">
+                  <a href="https://github.com/menasamir-511" target="_blank" rel="noopener noreferrer">github.com/menasamir-511</a>
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="chip-icon chip-icon-teal" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+              </span>
+              <div>
+                <p class="contact-label">Location</p>
+                <p class="contact-value">Egypt <span class="meta-sep">·</span> open to remote work</p>
+              </div>
+            </li>
+          </ul>
+          <p class="contact-note">I usually reply within <span class="ph">[reply time]</span>.</p>
+        </article>
+
+        <article class="card contact-form-card">
+          <form class="contact-form" id="contact-form" novalidate>
+            <p class="form-note" id="form-note" role="status"></p>
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input id="cf-name" name="name" type="text" placeholder="Jane Doe" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="cf-email">Email address</label>
+              <input id="cf-email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Hi! I'd like to talk about..."></textarea>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M21 3.5L10.5 14M21 3.5l-6.5 17-4-7-7-4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+              Send message
+            </button>
+            <p class="form-hint">
+              This form opens your email app. Add your address in the Email field to make it work
+              (see the placeholder list at the top of index.html).
+            </p>
+          </form>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= 09 · FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="logo" href="#top">MENA<span class="logo-dot">.</span>SAMIR</a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <ul class="social social-sm">
+      <li>
+        <a class="social-link" href="https://github.com/menasamir-511" aria-label="GitHub profile (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.47.08.65-.2.65-.45v-1.6c-2.6.56-3.15-1.25-3.15-1.25-.42-1.08-1.03-1.37-1.03-1.37-.85-.58.06-.57.06-.57.94.07 1.43.97 1.43.97.83 1.42 2.18 1.01 2.71.77.08-.6.33-1.01.6-1.25-2.08-.24-4.26-1.04-4.26-4.63 0-1.02.36-1.86.96-2.51-.1-.24-.42-1.19.09-2.48 0 0 .78-.25 2.56.96a8.8 8.8 0 0 1 4.66 0c1.78-1.21 2.56-.96 2.56-.96.51 1.29.19 2.24.09 2.48.6.65.96 1.49.96 2.51 0 3.6-2.19 4.39-4.28 4.62.34.29.64.87.64 1.75v2.6c0 .25.17.54.66.45A9.5 9.5 0 0 0 12 2.5z" fill="currentColor"/>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a class="social-link" href="https://www.linkedin.com/in/mena-samir-34b607397" aria-label="LinkedIn profile (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5.5 8.5h3v10h-3zM7 4.2a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM11 8.5h2.9v1.4c.5-.9 1.5-1.6 2.9-1.6 2.2 0 3.2 1.4 3.2 3.7v6.5h-3v-5.7c0-1.3-.5-2-1.6-2-1 0-1.6.7-1.6 2v5.7H11z" fill="currentColor"/>
+          </svg>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span id="year">2026</span> Mena Samir. Built with plain HTML, CSS and JavaScript.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
